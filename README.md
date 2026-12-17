@@ -35,8 +35,8 @@ Kitta 是一款在保证代码不出域的前提下，为代码仓库提供专�
 
 ### Qoder
 
-在扩展商城直接搜索 Kitta 安装。
-或从 Release 下载 `kitta-review-<版本>.zip`，通过扩展 → 右上角添加插件 → 导入插件 安装。
+- **推荐**：在 [Qoder 扩展商城](https://qoder.com/zh/marketplace/plugin?id=7b5851b2-1959-40bb-8f33-6fe82de71ccc) 点击安装，或在 Qoder 客户端扩展搜索 Kitta 安装。
+- **离线安装**：从 Release 下载 `kitta-review-<版本>.zip`，通过扩展 → 右上角添加插件 → 导入插件 安装。
 
 ### Qoder CLI
 
@@ -105,3 +105,11 @@ qodercli plugin install path/to/kitta-review-<版本>.zip
 ## 许可证
 
 Kitta 采用 [Apache-2.0](LICENSE) 许可证。
+
+---
+
+## 反馈与交流
+
+欢迎使用 **钉钉** 扫码加入 Kitta 支持群，交流使用体验、反馈问题与建议。
+
+<img src="assets/dingtalk-qr.png" alt="Kitta 钉钉群二维码" width="240">
