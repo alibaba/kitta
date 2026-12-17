@@ -12,7 +12,8 @@
 
 [使用文档](DOCUMENTATION.md) · [快速开始](#快速开始) ·
 [命令与审查范围](DOCUMENTATION.md#命令与审查范围) · [许可证](LICENSE) ·
-[GitHub 仓库](https://github.com/alibaba/kitta)
+[GitHub 仓库](https://github.com/alibaba/kitta) ·
+[Releases](https://github.com/alibaba/kitta/releases)
 
 [![License](https://img.shields.io/badge/License-Apache--2.0-blue.svg)](LICENSE)
 [![Platform](https://img.shields.io/badge/Platform-Linux%20%7C%20macOS-lightgrey.svg)](DOCUMENTATION.md#环境要求)
@@ -36,11 +37,11 @@ Kitta 是一款在保证代码不出域的前提下，为代码仓库提供专�
 ### Qoder
 
 - **推荐**：在 [Qoder 扩展商城](https://qoder.com/zh/marketplace/plugin?id=7b5851b2-1959-40bb-8f33-6fe82de71ccc) 点击安装，或在 Qoder 客户端扩展搜索 Kitta 安装。
-- **离线安装**：从 Release 下载 `kitta-review-<版本>.zip`，通过扩展 → 右上角添加插件 → 导入插件 安装。
+- **离线安装**：从 [Release](https://github.com/alibaba/kitta/releases) 下载 `kitta-review-<版本>.zip`，通过扩展 → 右上角添加插件 → 导入插件 安装。
 
 ### Qoder CLI
 
-从 Release 下载 `kitta-review-<版本>.zip` 后执行如下命令安装：
+从 [Release](https://github.com/alibaba/kitta/releases) 下载 `kitta-review-<版本>.zip` 后执行如下命令安装：
 
 ```bash
 qodercli plugin install path/to/kitta-review-<版本>.zip
@@ -48,7 +49,7 @@ qodercli plugin install path/to/kitta-review-<版本>.zip
 
 ### QoderIDE
 
-从 Release 下载 `kitta-review-<版本>.zip`（保持文件名不变），通过 面板右上角 → 用户设置 → QoderIDE 设置 → 插件 → 导入 安装；SSH 远程工作区先用 Qoder CLI 安装，或先用 QoderIDE 打开一次远程工作区后再用 `qoder` 命令安装。
+从 [Release](https://github.com/alibaba/kitta/releases) 下载 `kitta-review-<版本>.zip`，通过 面板右上角 → 用户设置 → QoderIDE 设置 → 插件 → 导入 安装；SSH 远程工作区先用 Qoder CLI 安装，或先用 QoderIDE 打开一次远程工作区后再用 `qoder` 命令安装。
 
 ### 调用方式
 
