@@ -75,23 +75,29 @@ qodercli plugin install path/to/kitta-review-<版本>   # 解压后的文件夹�
 
 ## 为什么选择 Kitta
 
+### 全量增量双模扫描
+
+支持全量与增量两种扫描模式，灵活适配不同审查环节与需求。
+
+![全量/增量双模式扫描：按需切换范围，覆盖不同审查场景](assets/highlights/two-scan-mode.gif)
+
 ### 专家经验赋能审查
 
 按项目语言、所属领域与改动特征动态组合审查知识，让专家经验参与具体代码分析。
 
 ![专家审查知识按需编排：识别改动、匹配知识、按需下发](assets/highlights/knowledge-orchestration.gif)
 
-### 独立复核去伪存真
-
-高风险问题交由独立复核重复验证，减少误报，持续校正问题描述与严重程度。
-
-![独立专家复核：提出候选、独立取证、校正结论](assets/highlights/independent-verification.gif)
-
 ### 代码隐私保护
 
 代码读取、审查取证与报告保存均在本地完成，远程服务只下发审查知识、不上传源码，确保用户数据不出域。
 
 ![用户数据始终留在本地，不出域：本地代码取证、规则知识返回](assets/highlights/local-code-privacy.gif)
+
+### 独立复核去伪存真
+
+高风险问题交由独立复核重复验证，减少误报，持续校正问题描述与严重程度。
+
+![独立专家复核：提出候选、独立取证、校正结论](assets/highlights/independent-verification.gif)
 
 ---
 
