@@ -41,10 +41,17 @@ Kitta 是一款在保证代码不出域的前提下，为代码仓库提供专�
 
 ### Qoder CLI
 
-从 [Release](https://github.com/alibaba/kitta/releases) 下载 `kitta-review-<版本>.zip` 后执行如下命令安装：
+方式一：直接将本仓库 clone 到本地，然后对仓库路径执行安装：
 
 ```bash
-qodercli plugin install path/to/kitta-review-<版本>.zip
+git clone https://github.com/alibaba/kitta.git
+qodercli plugin install path/to/kitta
+```
+
+方式二：从 [Release](https://github.com/alibaba/kitta/releases) 下载 `kitta-review-<版本>.zip` 并解压，然后对解压后的文件夹执行安装：
+
+```bash
+qodercli plugin install path/to/kitta-review-<版本>   # 解压后的文件夹路径
 ```
 
 ### QoderIDE

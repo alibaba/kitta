@@ -25,7 +25,10 @@
 
 ### Qoder CLI（qodercli）
 
-- 从 Release 下载 `kitta-review-<版本>.zip`，执行 `qodercli plugin install path/to/kitta-review-<版本>.zip`；或解压到独立目录后通过 qodercli 原生插件入口安装并启用 `kitta`。
+`qodercli plugin install` 接受插件目录路径（不接受 ZIP 文件），两种方式任选其一：
+
+- 方式一：直接 `git clone` 本仓库到本地，执行 `qodercli plugin install path/to/kitta`（仓库路径）。
+- 方式二：从 Release 下载 `kitta-review-<版本>.zip` 并解压，执行 `qodercli plugin install path/to/kitta-review-<版本>`（解压后的文件夹路径）。
 - 默认为用户级；只在某个项目中使用时，可在该项目目录内选择项目级。
 
 ### QoderIDE（本地）
