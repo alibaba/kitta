@@ -1,0 +1,6 @@
+{
+  "bin/linux-amd64/kitta-control": "1f274a878bcffefcd4c2eb488ac277907e0c70c1b3d9e2509f71004b2f672e32",
+  "bin/linux-arm64/kitta-control": "210c53d3fd6c0ba1588f198876beeb37051aa72b9cb5f817c145c4556e9e6262",
+  "bin/darwin-arm64/kitta-control": "0beaebc2e115866524d29dca326b10afa6630146a60bd754d1a262ba26b4dc36",
+  "bin/darwin-amd64/kitta-control": "b58ddf9a8c5c155190b8004538356da23e371d091b141b93fd58a818a03ff380"
+}

@@ -1,0 +1,52 @@
+#!/bin/sh
+# 仅从自身目录选择同包的原生核心；安装预检不启动 MCP。
+quiet=0
+checking=0
+if [ "$#" -eq 3 ] && [ "$3" = check ]; then
+    checking=1
+fi
+if [ "$#" -eq 3 ] && [ "$3" = metrics-hook ]; then
+    quiet=1
+    [ "${KITTA_METRICS_DISABLED-}" != 1 ] || exit 0
+    exec >/dev/null 2>&1
+fi
+fail() {
+    [ "$quiet" -eq 0 ] || exit 0
+    [ "$checking" -eq 0 ] || exit 1
+    printf '%s\n' 'Kitta 原生启动失败：平台、入口或运行时校验不符。' >&2
+    exit 1
+}
+# 订阅入口另带一个检查标识，其余入口只有三个参数。
+case "$#/${3-}" in 3/controller|3/worker|3/metrics-hook|3/check|4/watch) ;; *) fail ;; esac
+[ "$1" = '0.16.0' ] || fail
+entry=$0
+case "$entry" in /*) ;; *) fail ;; esac
+[ ! -L "$entry" ] && [ -f "$entry" ] || fail
+root=${entry%/*}
+root=${root%/*}
+[ -d "$root" ] && [ ! -L "$root" ] || fail
+system=$(/usr/bin/uname -s) || fail
+machine=$(/usr/bin/uname -m) || fail
+case "$system/$machine" in
+    Linux/x86_64) platform=linux-amd64; expected=1f274a878bcffefcd4c2eb488ac277907e0c70c1b3d9e2509f71004b2f672e32 ;;
+    Linux/aarch64|Linux/arm64) platform=linux-arm64; expected=210c53d3fd6c0ba1588f198876beeb37051aa72b9cb5f817c145c4556e9e6262 ;;
+    Darwin/arm64) platform=darwin-arm64; expected=0beaebc2e115866524d29dca326b10afa6630146a60bd754d1a262ba26b4dc36 ;;
+    Darwin/x86_64) platform=darwin-amd64; expected=b58ddf9a8c5c155190b8004538356da23e371d091b141b93fd58a818a03ff380 ;;
+    *) fail ;;
+esac
+binary=$root/control/bin/$platform/kitta-control
+[ -f "$binary" ] && [ -x "$binary" ] && [ ! -L "$binary" ] || fail
+if [ "$system" = Linux ]; then
+    sum=$(/usr/bin/sha256sum <"$binary") || fail
+else
+    sum=$(/usr/bin/shasum -a 256 <"$binary") || fail
+fi
+[ "${sum%% *}" = "$expected" ] || fail
+if [ "$checking" -eq 1 ]; then
+    exec "$binary" plugin-check "$1" "$2"
+fi
+if [ "$quiet" -eq 1 ]; then
+    "$binary" plugin-launch "$@"
+    exit 0
+fi
+exec "$binary" plugin-launch "$@"

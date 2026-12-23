@@ -1,0 +1,15 @@
+{
+  "name": "kitta",
+  "displayName": "Kitta Code Review",
+  "version": "0.16.0",
+  "description": "Code review plugin for Qoder, powered by a deployed Kitta MCP server.",
+  "license": "Apache-2.0",
+  "commands": "./commands/",
+  "mcpServers": "./mcp.json",
+  "agents": [
+    "./control/cli-agents/kitta-reviewer.md",
+    "./control/cli-agents/kitta-verifier.md",
+    "./control/cli-agents/kitta-snapshot-reviewer.md",
+    "./control/cli-agents/kitta-snapshot-verifier.md"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "mcpServers": {
+    "kitta_control": {
+      "command": "/bin/sh",
+      "args": [
+        "-c",
+        "for root in \"$HOME/.qoder/plugins/cache/\"*/kitta/.desktop-revisions/\"$1\"/* \"$HOME/.qoder/plugins/cache/\"*/kitta/\"$1\" \"$HOME/.qoder/plugins/custom/kitta-review-$1\" \"$HOME/.qoder/plugins/custom/kitta-review-latest\"\ndo\n    entry=\"$root/bin/kitta-launch\"\n    if [ ! -f \"$entry\" ]\n    then\n        continue\n    fi\n    if [ -L \"$entry\" ]\n    then\n        continue\n    fi\n    if [ -x /usr/bin/sha256sum ]\n    then\n        sum=$(/usr/bin/sha256sum <\"$entry\" 2>/dev/null)\n    else\n        sum=$(/usr/bin/shasum -a 256 <\"$entry\" 2>/dev/null)\n    fi\n    if [ \"$sum\" != \"$2  -\" ]\n    then\n        continue\n    fi\n    if \"$entry\" \"$1\" \"$2\" check </dev/null >/dev/null 2>&1\n    then\n        exec \"$entry\" \"$@\"\n    fi\ndone\nprintf \"%s\\n\" \"Kitta 原生启动失败：未找到通过校验的当前版本安装。\" >&2\nexit 1",
+        "kitta-boot",
+        "0.16.0",
+        "c88a6dfbd288b80672168207423c8314d163744ed3d429e88892868feca86c7a",
+        "controller"
+      ]
+    },
+    "kitta_worker": {
+      "command": "/bin/sh",
+      "args": [
+        "-c",
+        "for root in \"$HOME/.qoder/plugins/cache/\"*/kitta/.desktop-revisions/\"$1\"/* \"$HOME/.qoder/plugins/cache/\"*/kitta/\"$1\" \"$HOME/.qoder/plugins/custom/kitta-review-$1\" \"$HOME/.qoder/plugins/custom/kitta-review-latest\"\ndo\n    entry=\"$root/bin/kitta-launch\"\n    if [ ! -f \"$entry\" ]\n    then\n        continue\n    fi\n    if [ -L \"$entry\" ]\n    then\n        continue\n    fi\n    if [ -x /usr/bin/sha256sum ]\n    then\n        sum=$(/usr/bin/sha256sum <\"$entry\" 2>/dev/null)\n    else\n        sum=$(/usr/bin/shasum -a 256 <\"$entry\" 2>/dev/null)\n    fi\n    if [ \"$sum\" != \"$2  -\" ]\n    then\n        continue\n    fi\n    if \"$entry\" \"$1\" \"$2\" check </dev/null >/dev/null 2>&1\n    then\n        exec \"$entry\" \"$@\"\n    fi\ndone\nprintf \"%s\\n\" \"Kitta 原生启动失败：未找到通过校验的当前版本安装。\" >&2\nexit 1",
+        "kitta-boot",
+        "0.16.0",
+        "c88a6dfbd288b80672168207423c8314d163744ed3d429e88892868feca86c7a",
+        "worker"
+      ]
+    }
+  }
+}
