@@ -111,7 +111,7 @@ qodercli plugin install path/to/kitta-review-<版本>   # 解压后的文件夹�
 | [命令与审查范围](DOCUMENTATION.md#命令与审查范围) | CLI 命令、区间规则与并发行为 |
 | [查看结果](DOCUMENTATION.md#查看结果) | 会话内摘要、报告保存与 `report.json` |
 | [隐私与使用边界](DOCUMENTATION.md#隐私与使用边界) | 模型额度、时限与报告留存 |
-| [卸载](DOCUMENTATION.md#卸载) | 插件与 Sidebar 的卸载 |
+| [卸载](DOCUMENTATION.md#卸载) | 插件卸载 |
 | [许可证](LICENSE) | Apache-2.0 标准条款 |
 
 ---
