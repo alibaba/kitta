@@ -8,7 +8,7 @@
       "name": "kitta",
       "source": "./",
       "description": "面向 Qoder 的代码审查插件，通过 Kitta 服务提供审查能力。",
-      "version": "0.16.0",
+      "version": "0.16.10",
       "category": "Coding",
       "tags": [
         "code-review",

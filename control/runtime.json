@@ -3,19 +3,19 @@
   "runtimes": {
     "linux-amd64": {
       "binary": "bin/linux-amd64/kitta-control",
-      "binarySha256": "1f274a878bcffefcd4c2eb488ac277907e0c70c1b3d9e2509f71004b2f672e32"
+      "binarySha256": "cd124d1dc851bb423f9b1d94766f6df35c7afcb87f0e1c0bb2d64431791057fc"
     },
     "linux-arm64": {
       "binary": "bin/linux-arm64/kitta-control",
-      "binarySha256": "210c53d3fd6c0ba1588f198876beeb37051aa72b9cb5f817c145c4556e9e6262"
+      "binarySha256": "c5e53ad49323a2db03cb2c2740e00368827b25440fc3f25c1a778f98b4ec476c"
     },
     "darwin-arm64": {
       "binary": "bin/darwin-arm64/kitta-control",
-      "binarySha256": "0beaebc2e115866524d29dca326b10afa6630146a60bd754d1a262ba26b4dc36"
+      "binarySha256": "b7b83f7d985b14a248c3125a6137f67e18da2a687814f58b0fadee2e9f7f2f10"
     },
     "darwin-amd64": {
       "binary": "bin/darwin-amd64/kitta-control",
-      "binarySha256": "b58ddf9a8c5c155190b8004538356da23e371d091b141b93fd58a818a03ff380"
+      "binarySha256": "2b4372a4d77959aa0dfde92ecd23b7f316cc8385456fc3cf693360cb04184eec"
     }
   }
 }

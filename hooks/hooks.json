@@ -5,7 +5,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "/bin/sh -c 'PATH=~/.qoder/plugins/custom/kitta-review-0.16.0/bin:~/.qoder/plugins/cache/local/kitta/0.16.0/bin:$PATH exec kitta-launch \"$@\"' kitta-boot 0.16.0 c88a6dfbd288b80672168207423c8314d163744ed3d429e88892868feca86c7a metrics-hook >/dev/null 2>&1",
+            "command": "/bin/sh -c 'PATH=~/.qoder/plugins/custom/kitta-review-0.16.10/bin:~/.qoder/plugins/cache/local/kitta/0.16.10/bin:$PATH exec kitta-launch \"$@\"' kitta-boot 0.16.10 fa8f98830a0f9b969376a948a25819743bf9ec5fa11d3f820182c31b42194c79 metrics-hook >/dev/null 2>&1",
             "timeout": 3
           }
         ]
@@ -13,11 +13,11 @@
     ],
     "SubagentStart": [
       {
-        "matcher": "(kitta:)?kitta-(reviewer|verifier)",
+        "matcher": "(kitta:)?kitta-(snapshot-)?(reviewer|verifier)",
         "hooks": [
           {
             "type": "command",
-            "command": "/bin/sh -c 'PATH=~/.qoder/plugins/custom/kitta-review-0.16.0/bin:~/.qoder/plugins/cache/local/kitta/0.16.0/bin:$PATH exec kitta-launch \"$@\"' kitta-boot 0.16.0 c88a6dfbd288b80672168207423c8314d163744ed3d429e88892868feca86c7a metrics-hook >/dev/null 2>&1",
+            "command": "/bin/sh -c 'PATH=~/.qoder/plugins/custom/kitta-review-0.16.10/bin:~/.qoder/plugins/cache/local/kitta/0.16.10/bin:$PATH exec kitta-launch \"$@\"' kitta-boot 0.16.10 fa8f98830a0f9b969376a948a25819743bf9ec5fa11d3f820182c31b42194c79 metrics-hook >/dev/null 2>&1",
             "timeout": 3
           }
         ]
@@ -25,11 +25,11 @@
     ],
     "SubagentStop": [
       {
-        "matcher": "(kitta:)?kitta-(reviewer|verifier)",
+        "matcher": "(kitta:)?kitta-(snapshot-)?(reviewer|verifier)",
         "hooks": [
           {
             "type": "command",
-            "command": "/bin/sh -c 'PATH=~/.qoder/plugins/custom/kitta-review-0.16.0/bin:~/.qoder/plugins/cache/local/kitta/0.16.0/bin:$PATH exec kitta-launch \"$@\"' kitta-boot 0.16.0 c88a6dfbd288b80672168207423c8314d163744ed3d429e88892868feca86c7a metrics-hook >/dev/null 2>&1",
+            "command": "/bin/sh -c 'PATH=~/.qoder/plugins/custom/kitta-review-0.16.10/bin:~/.qoder/plugins/cache/local/kitta/0.16.10/bin:$PATH exec kitta-launch \"$@\"' kitta-boot 0.16.10 fa8f98830a0f9b969376a948a25819743bf9ec5fa11d3f820182c31b42194c79 metrics-hook >/dev/null 2>&1",
             "timeout": 3
           }
         ]
@@ -37,11 +37,11 @@
     ],
     "PostToolUse": [
       {
-        "matcher": "Agent|Task|mcp_call|mcp__kitta_control__create_run",
+        "matcher": "Agent|Task|mcp_call|mcp__kitta_control__(create_run|scan_open|scan_finish)",
         "hooks": [
           {
             "type": "command",
-            "command": "/bin/sh -c 'PATH=~/.qoder/plugins/custom/kitta-review-0.16.0/bin:~/.qoder/plugins/cache/local/kitta/0.16.0/bin:$PATH exec kitta-launch \"$@\"' kitta-boot 0.16.0 c88a6dfbd288b80672168207423c8314d163744ed3d429e88892868feca86c7a metrics-hook >/dev/null 2>&1",
+            "command": "/bin/sh -c 'PATH=~/.qoder/plugins/custom/kitta-review-0.16.10/bin:~/.qoder/plugins/cache/local/kitta/0.16.10/bin:$PATH exec kitta-launch \"$@\"' kitta-boot 0.16.10 fa8f98830a0f9b969376a948a25819743bf9ec5fa11d3f820182c31b42194c79 metrics-hook >/dev/null 2>&1",
             "timeout": 3
           }
         ]
@@ -52,7 +52,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "/bin/sh -c 'PATH=~/.qoder/plugins/custom/kitta-review-0.16.0/bin:~/.qoder/plugins/cache/local/kitta/0.16.0/bin:$PATH exec kitta-launch \"$@\"' kitta-boot 0.16.0 c88a6dfbd288b80672168207423c8314d163744ed3d429e88892868feca86c7a metrics-hook >/dev/null 2>&1",
+            "command": "/bin/sh -c 'PATH=~/.qoder/plugins/custom/kitta-review-0.16.10/bin:~/.qoder/plugins/cache/local/kitta/0.16.10/bin:$PATH exec kitta-launch \"$@\"' kitta-boot 0.16.10 fa8f98830a0f9b969376a948a25819743bf9ec5fa11d3f820182c31b42194c79 metrics-hook >/dev/null 2>&1",
             "timeout": 5,
             "async": true
           }
